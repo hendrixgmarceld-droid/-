@@ -1,0 +1,2 @@
+97d59984db201e3d9b5469bdbca5de2e47043a0cd58a22209c78eedfeefdb6aa  ResonanceTerminal-3.1.2-x64.exe
+313d5264a564c17d7178a437dc4dc53ecee364fdcb5cfff3b559ae1a072c16c9  TianyiAgent-3.2.2-x64.exe
